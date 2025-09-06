@@ -1,0 +1,5 @@
+[0m[[0m[0mdebug[0m] [0m[0mCopy resource mappings: [0m
+[0m[[0m[0mdebug[0m] [0m[0m	(C:\Users\Yazi\IdeaProjects\com.base.crud.app\src\main\resources\application.properties,C:\Users\Yazi\IdeaProjects\com.base.crud.app\target\scala-3.6.4\classes\application.properties)[0m
+[0m[[0m[0mdebug[0m] [0m[0m	(C:\Users\Yazi\IdeaProjects\com.base.crud.app\src\main\resources\templates\articles.ftl,C:\Users\Yazi\IdeaProjects\com.base.crud.app\target\scala-3.6.4\classes\templates\articles.ftl)[0m
+[0m[[0m[0mdebug[0m] [0m[0m	(C:\Users\Yazi\IdeaProjects\com.base.crud.app\src\main\resources\templates\create-article.ftl,C:\Users\Yazi\IdeaProjects\com.base.crud.app\target\scala-3.6.4\classes\templates\create-article.ftl)[0m
+[0m[[0m[0mdebug[0m] [0m[0m	(C:\Users\Yazi\IdeaProjects\com.base.crud.app\src\main\resources\templates\update-article.ftl,C:\Users\Yazi\IdeaProjects\com.base.crud.app\target\scala-3.6.4\classes\templates\update-article.ftl)[0m

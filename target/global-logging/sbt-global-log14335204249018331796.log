@@ -1,0 +1,11 @@
+[debug] > Exec(st clean compile, None, None)
+[error] Expected ID character
+[error] Not a valid command: st
+[error] Expected project ID
+[error] Expected configuration
+[error] Expected ':'
+[error] Expected key
+[error] Not a valid key: st
+[error] st clean compile
+[error]   ^
+[debug] > Exec(idea-shell, None, None)

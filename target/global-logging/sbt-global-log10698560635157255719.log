@@ -1,0 +1,8 @@
+[debug] > Exec(sensaiec, None, None)
+[error] Not a valid command: sensaiec (similar: inspect, session)
+[error] Not a valid project ID: sensaiec
+[error] Expected ':'
+[error] Not a valid key: sensaiec (similar: name, insideCI)
+[error] sensaiec
+[error]         ^
+[debug] > Exec(idea-shell, None, None)

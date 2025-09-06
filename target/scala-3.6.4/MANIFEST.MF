@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Main-Class: com.base.crud.app.Application
+Specification-Title: com.base.crud.app
+Specification-Version: 1.0.0
+Specification-Vendor: com-base-crud-app
+Implementation-Title: com.base.crud.app
+Implementation-Version: 1.0.0
+Implementation-Vendor: com-base-crud-app
+Implementation-Vendor-Id: com-base-crud-app
+
